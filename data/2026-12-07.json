@@ -1,10 +1,12 @@
 {
-  "generated_at_kst": "2026-12-07 06:50:35",
+  "generated_at_kst": "2026-12-07 11:50:12",
   "thresholds": {
     "gain": 2.0,
     "loss": -3.0
   },
-  "errors": [],
+  "errors": [
+    "한국장 개장 중 실행됨 (11:50 KST). 당일 미완성 봉은 제외했고 직전 거래일 종가를 담았습니다. 개장 전 브리핑 용도로는 실행 시각을 확인하십시오."
+  ],
   "us_date": "2026-12-04",
   "sectors": [
     {
@@ -1776,10 +1778,12 @@
     }
   },
   "freshness": {
-    "run_kst": "2026-12-07 06:50:35",
+    "run_kst": "2026-12-07 11:50:12",
     "expected_prev_business_day": "2026-12-04",
     "us_date": "2026-12-04",
     "kr_date": "2026-12-04",
-    "incomplete_bars_dropped": {}
+    "incomplete_bars_dropped": {
+      "KR": 235
+    }
   }
 }
