@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-11 20:06:06",
+  "generated_at_kst": "2026-12-11 20:12:01",
   "thresholds": {
     "gain": 2.0,
     "loss": -3.0
@@ -453,21 +453,6 @@
       "change_5d_pct": -8.46
     },
     {
-      "ticker": "ARM",
-      "name": null,
-      "date": "2026-12-10",
-      "open": 157.75,
-      "high": 165.39,
-      "low": 151.91,
-      "close": 152.12,
-      "change_pct": -5.6,
-      "volume": 7862200,
-      "avg_volume_20d": 5786670,
-      "volume_ratio": 1.36,
-      "close_position_pct": 1.5,
-      "change_5d_pct": -15.31
-    },
-    {
       "ticker": "QCOM",
       "name": null,
       "date": "2026-12-10",
@@ -481,6 +466,21 @@
       "volume_ratio": 0.79,
       "close_position_pct": 2.6,
       "change_5d_pct": -10.1
+    },
+    {
+      "ticker": "ARM",
+      "name": null,
+      "date": "2026-12-10",
+      "open": 157.75,
+      "high": 165.39,
+      "low": 151.91,
+      "close": 152.12,
+      "change_pct": -5.6,
+      "volume": 7862200,
+      "avg_volume_20d": 5786670,
+      "volume_ratio": 1.36,
+      "close_position_pct": 1.5,
+      "change_5d_pct": -15.31
     },
     {
       "ticker": "NVDA",
@@ -1206,9 +1206,9 @@
       "low": 64800.0,
       "close": 68100.0,
       "change_pct": -0.29,
-      "volume": 236819,
+      "volume": 239105,
       "avg_volume_20d": 236445,
-      "volume_ratio": 1.0,
+      "volume_ratio": 1.01,
       "close_position_pct": 48.5,
       "change_5d_pct": -24.58,
       "code": "087010"
@@ -1542,9 +1542,9 @@
       "low": 3920.0,
       "close": 3930.0,
       "change_pct": -4.96,
-      "volume": 1077949,
+      "volume": 1088615,
       "avg_volume_20d": 851752,
-      "volume_ratio": 1.27,
+      "volume_ratio": 1.28,
       "close_position_pct": 5.9,
       "change_5d_pct": -3.79,
       "code": "041190"
@@ -1654,7 +1654,7 @@
       "low": 49600.0,
       "close": 50300.0,
       "change_pct": -7.02,
-      "volume": 1414892,
+      "volume": 1417138,
       "avg_volume_20d": 634382,
       "volume_ratio": 2.23,
       "close_position_pct": 31.8,
@@ -1702,9 +1702,9 @@
       "low": 136900.0,
       "close": 137100.0,
       "change_pct": -9.33,
-      "volume": 1262654,
+      "volume": 1276353,
       "avg_volume_20d": 1478006,
-      "volume_ratio": 0.85,
+      "volume_ratio": 0.86,
       "close_position_pct": 2.5,
       "change_5d_pct": -11.32,
       "code": "036930"
@@ -2064,7 +2064,7 @@
     }
   },
   "freshness": {
-    "run_kst": "2026-12-11 20:06:06",
+    "run_kst": "2026-12-11 20:12:01",
     "expected_prev_business_day": "2026-12-10",
     "us_date": "2026-12-10",
     "kr_date": "2026-12-11",
