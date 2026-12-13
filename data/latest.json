@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-13 06:50:33",
+  "generated_at_kst": "2026-12-14 06:50:31",
   "thresholds": {
     "gain": 2.0,
     "loss": -3.0
@@ -1851,7 +1851,7 @@
     }
   },
   "freshness": {
-    "run_kst": "2026-12-13 06:50:33",
+    "run_kst": "2026-12-14 06:50:31",
     "expected_prev_business_day": "2026-12-11",
     "us_date": "2026-12-11",
     "kr_date": "2026-12-11",
