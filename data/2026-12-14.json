@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-14 18:39:23",
+  "generated_at_kst": "2026-12-14 18:43:09",
   "thresholds": {
     "gain": 2.0,
     "loss": -3.0
@@ -917,7 +917,7 @@
       "low": 70700.0,
       "close": 75700.0,
       "change_pct": 11.16,
-      "volume": 441689,
+      "volume": 441769,
       "avg_volume_20d": 240907,
       "volume_ratio": 1.83,
       "close_position_pct": 46.3,
@@ -1045,7 +1045,7 @@
       "low": 139400.0,
       "close": 142000.0,
       "change_pct": 3.57,
-      "volume": 726839,
+      "volume": 727300,
       "avg_volume_20d": 1435626,
       "volume_ratio": 0.51,
       "close_position_pct": 57.8,
@@ -1077,7 +1077,7 @@
       "low": 50900.0,
       "close": 52000.0,
       "change_pct": 3.38,
-      "volume": 374439,
+      "volume": 374540,
       "avg_volume_20d": 669102,
       "volume_ratio": 0.56,
       "close_position_pct": 73.3,
@@ -1285,7 +1285,7 @@
       "low": 3900.0,
       "close": 3935.0,
       "change_pct": 0.13,
-      "volume": 849619,
+      "volume": 850142,
       "avg_volume_20d": 862468,
       "volume_ratio": 0.99,
       "close_position_pct": 19.4,
@@ -1855,7 +1855,7 @@
     }
   },
   "freshness": {
-    "run_kst": "2026-12-14 18:39:23",
+    "run_kst": "2026-12-14 18:43:09",
     "expected_prev_business_day": "2026-12-11",
     "us_date": "2026-12-11",
     "kr_date": "2026-12-14",
